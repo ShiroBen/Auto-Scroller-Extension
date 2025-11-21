@@ -1,0 +1,7 @@
+body{font-family:Segoe UI,Arial,Helvetica,sans-serif;margin:0;padding:12px;width:260px}
+.container h1{font-size:16px;margin:0 0 8px 0}
+.controls{display:flex;gap:8px;margin-bottom:8px}
+.controls button{flex:1;padding:6px}
+.speed{margin-bottom:8px}
+.status{font-size:12px;color:#333}
+footer{margin-top:10px;font-size:11px;color:#666}
